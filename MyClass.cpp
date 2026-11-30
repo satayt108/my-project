@@ -21,6 +21,12 @@ public:
     void printInfo() {
         wcout << L"Студент: " << name << L", Возраст: " << age << endl;
     }
+void setAge(int newAge) {
+    if (newAge > 0) {
+        age - newAge;
+        wcout << L"Возраст обновлен." << endl;
+    }
+ }   
 };
 
 int main() {
